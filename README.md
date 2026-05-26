@@ -18,7 +18,7 @@ I enjoy turning data into insights, and insights into decisions.
 
 **Programming & Data**
 - Python | SQL  
-- Pandas | NumPy  
+- Pandas | NumPy
 
 **Machine Learning**
 - Scikit-Learn  
@@ -45,21 +45,7 @@ I enjoy turning data into insights, and insights into decisions.
 ### 🧾 Customer Churn Prediction
 Machine learning model to predict telecom customer churn using classification techniques.
 
-🔗 *Replace with your repo link*
-
----
-
-### 📈 (Add Project Name)
-Short description of your project.
-
-🔗 *Add link*
-
----
-
-### 📉 (Add Project Name)
-Short description of your project.
-
-🔗 *Add link*
+🔗 https://github.com/Jfserichol/customer-churn-prediction
 
 ---
 
@@ -71,9 +57,9 @@ Building a strong portfolio of end-to-end data science projects with real busine
 
 ## 📫 Contact
 
-- LinkedIn: *add link here*  
-- Email: *add email here*  
-- GitHub: *you are here*
+- LinkedIn: www.linkedin.com/in/juan-serichol
+- Email: jfserichol@gmail.com 
+- GitHub: https://github.com/Jfserichol
 
 ---
 
